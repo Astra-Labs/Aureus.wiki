@@ -1,56 +1,89 @@
-# Codebase
-> Installation
-> Contributing
+<details>
+<summary>Codebase</summary>
++ <details>
+    <summary>Installation</summary>
+    <summary>Contributing</summary>
+   </details>
+</details>
 
-# Tutorials
-> Initializing your resource
-> Creating a new view
-> Creating a Core Tool
-> Managing Safety Plan items
+<details>
+<summary>Tutorials</summary>
++ <details>
+    <summary>Initializing your resource</summary>
+    <summary>Creating a new view</summary>
+    <summary>Creating a Core Tool</summary>
+    <summary>Managing Safety Plan items</summary>
+   </details>
+</details>
 
-# Design
-> Exchange of Trust
-> Sensation 
+<details>
+<summary>Design</summary>
++ <details>
+    <summary>Exchange of Trust</summary>
+    <summary>Sensation</summary>
+   </details>
+</details>
 
-# Core
-> Accessibility
-> Foundation
-> > Decorators
-> > Sizing
-> > Coloration
-> Safety
+<details>
+<summary>Core</summary>
++ <details>
+    <summary>Accessibility</summary>
+    <summary>Foundation</summary>
+    + <details>
+        <summary>Decorators</summary>
+        <summary>Sizing</summary>
+         <summary>Coloration</summary>
+      </details>
+    <summary>Safety</summary>
+   </details>
+</details>
 
-# Objects
-> Components
-> Element
-> Functionality
-> Views
+<details>
+<summary>Objects</summary>
++ <details>
+    <summary>Components</summary>
+    <summary>Elements</summary>
+    <summary>Functionality</summary>
+    <summary>Views</summary>
+   </details>
+</details>
 
-# Widgets
+<details>
+<summary>Widgets</summary>
++ <details>
+    <summary>Components</summary>
+    + <details>
+        <summary>Alert Controllers</summary>
+        <summary>Buttons</summary>
+        <summary>Collection Views</summary>
+        <summary>Communication</summary>
+        <summary>Input Forms</summary>
+        <summary>Tabbing Bars</summary>
+    </details>
 
-> Components
->> Alert Controllers
->> Buttons
->> Collection Views
->> Communication
->> Input Forms
->> Tabbing Bars
+    <summary>Elements</summary>
+    + <details>
+        <summary>Badges</summary>
+        <summary>Cards</summary>
+        <summary>User Input</summary>
+        <summary>Misc</summary>
+    </details>
 
-> Elements
->> Badges
->> Cards
->> User Input
->> Misc
+    <summary>Tools</summary>
+    + <details>
+        <summary>Mini Tools</summary>
+        <summary>Trackers</summary>
+        <summary>User Input</summary>
+        <summary>User Selection</summary>
+    </details>
 
-> Views
->> Onboarding
->> Safety Plan
->> Supporting
->> Tool Library
->> Misc
-
-> Tools 
->> Mini Tools
->> Trackers
->> User Input
->> User Selection
+    <summary>Views</summary>
+    + <details>
+        <summary>Onboarding</summary>
+        <summary>Safety Plan</summary>
+        <summary>Supporting</summary>
+        <summary>Tool Library</summary>
+        <summary>Misc</summary>
+    </details>
+   </details>
+</details>
