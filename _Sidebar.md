@@ -1,8 +1,8 @@
 <details>
 <summary>Codebase</summary>
    <details>
-    1. <summary>Installation</summary>
-    2. <summary>Contributing</summary>
+    - <summary>Installation</summary>
+    - <summary>Contributing</summary>
    </details>
 </details>
 
@@ -18,7 +18,7 @@
 
 <details>
 <summary>Design</summary>
-+ <details>
+  <details>
     <summary>Exchange of Trust</summary>
     <summary>Sensation</summary>
    </details>
@@ -26,10 +26,10 @@
 
 <details>
 <summary>Core</summary>
-+ <details>
+  <details>
     <summary>Accessibility</summary>
     <summary>Foundation</summary>
-    + <details>
+      <details>
         <summary>Decorators</summary>
         <summary>Sizing</summary>
          <summary>Coloration</summary>
@@ -40,7 +40,7 @@
 
 <details>
 <summary>Objects</summary>
-+ <details>
+  <details>
     <summary>Components</summary>
     <summary>Elements</summary>
     <summary>Functionality</summary>
@@ -50,9 +50,9 @@
 
 <details>
 <summary>Widgets</summary>
-+ <details>
+  <details>
     <summary>Components</summary>
-    + <details>
+      <details>
         <summary>Alert Controllers</summary>
         <summary>Buttons</summary>
         <summary>Collection Views</summary>
@@ -62,7 +62,7 @@
     </details>
 
     <summary>Elements</summary>
-    + <details>
+      <details>
         <summary>Badges</summary>
         <summary>Cards</summary>
         <summary>User Input</summary>
@@ -70,7 +70,7 @@
     </details>
 
     <summary>Tools</summary>
-    + <details>
+      <details>
         <summary>Mini Tools</summary>
         <summary>Trackers</summary>
         <summary>User Input</summary>
@@ -78,7 +78,7 @@
     </details>
 
     <summary>Views</summary>
-    + <details>
+      <details>
         <summary>Onboarding</summary>
         <summary>Safety Plan</summary>
         <summary>Supporting</summary>
