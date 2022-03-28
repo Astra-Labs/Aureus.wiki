@@ -1,22 +1,22 @@
 # Installation 
 
-### NOTE: 
+### NOTE
 
 **Please note Aureus is in active beta development, and is pushing regular API breaking changes often. It is not recommended to build production apps on this if you are NOT developing an Astra resource. **
 
-### Downloading:
+### Downloading
 You can find Aureus on pub.dev here. Use the command 'flutter pub add aureus' in your Flutter project to add Aureus. 
 
-### Running:
+### Running
 In the main file of your project, before you return your app, create and pass the Aureus metadata to package variables before you run the app. 
 
-#### For web run: 
+#### For web projects 
 
 It's recommended you use the HTML web renderer with Aureus. 
 - flutter run -d chrome --web-renderer html
 - flutter web build --web-renderer html
   
-### In bugs
+### Bugs / Issues
 When you find a bug, please file an issue in the Aureus github repository. 
 
 <hr>
@@ -45,10 +45,10 @@ Objects that are not level one don’t have to be named 'object'. Name them clos
 
 ## Making a new widget 
 
-#### Details
+**Details**
 Sometimes, widgets will require an object to take in all of the data / to keep the codebase tidy. When making an object, don't include it in the same file as the widget initialization / build. 
 
-#### Steps 
+**Steps **
 -   Import aureus.dart
 -   Write description
 -   Create class that holds all properties and extends Stateful widget 
@@ -58,11 +58,11 @@ Sometimes, widgets will require an object to take in all of the data / to keep t
 
 
 ## Making a new object
-#### Details
+**Details**
 * Every widget gets one file for all of the matching object code to go into. E.G: AlertControllerComponent.dart has all matching objects in AlertControllerObjects.dart. Don’t make a new file for every kind of object that a widget has. Keep it in one file.
 * Objects are usually nested like Russian nesting dolls. The highest level one that contains all of the other objects is referred to as “Level 0”. The further down you go, the higher the level. With each object, write the level, the description, and the details of that specific object. 
 
-#### Steps 
+**Steps **
 * Name the object after the matching Widget. 
 * Set all properties as final (when possible), and initialize as required & named in the constructor.
 * Make sure to assert constructor input is valid and meets minimum requirements to make sure it doesn’t cause issues.
