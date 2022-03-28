@@ -1,9 +1,10 @@
 <details>
 <summary>Codebase</summary>
-    + Installation
-    + Contributing
+    - Installation
+    <br>
+    - Contributing
 </details>
-
+<hr>
 <details>
 <summary>Tutorials</summary>
   <details>
@@ -13,7 +14,7 @@
     4. <summary>Managing Safety Plan items</summary>
    </details>
 </details>
-
+<hr>
 <details>
 <summary>Design</summary>
   <details>
@@ -21,7 +22,7 @@
     <summary>Sensation</summary>
    </details>
 </details>
-
+<hr>
 <details>
 <summary>Core</summary>
   <details>
@@ -35,7 +36,7 @@
     <summary>Safety</summary>
    </details>
 </details>
-
+<hr>
 <details>
 <summary>Objects</summary>
   <details>
@@ -45,7 +46,7 @@
     <summary>Views</summary>
    </details>
 </details>
-
+<hr>
 <details>
 <summary>Widgets</summary>
   <details>
