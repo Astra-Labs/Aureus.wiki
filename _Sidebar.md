@@ -1,12 +1,12 @@
 <details>
-<summary>Codebase</summary>
+<summary># Codebase</summary>
     - Installation
     <br>
     - Contributing
 </details>
 <hr>
 <details>
-<summary>Tutorials</summary>
+<summary># Tutorials</summary>
   <details>
     1. <summary>Initializing your resource</summary>
     2. <summary>Creating a new view</summary>
@@ -16,7 +16,7 @@
 </details>
 <hr>
 <details>
-<summary>Design</summary>
+<summary># Design</summary>
   <details>
     <summary>Exchange of Trust</summary>
     <summary>Sensation</summary>
@@ -24,7 +24,7 @@
 </details>
 <hr>
 <details>
-<summary>Core</summary>
+<summary># Core</summary>
   <details>
     <summary>Accessibility</summary>
     <summary>Foundation</summary>
@@ -38,7 +38,7 @@
 </details>
 <hr>
 <details>
-<summary>Objects</summary>
+<summary># Objects</summary>
   <details>
     <summary>Components</summary>
     <summary>Elements</summary>
@@ -48,7 +48,7 @@
 </details>
 <hr>
 <details>
-<summary>Widgets</summary>
+<summary># Widgets</summary>
   <details>
     <summary>Components</summary>
       <details>
