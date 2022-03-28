@@ -1,9 +1,7 @@
 <details>
 <summary>Codebase</summary>
-   <details>
-    - <summary>Installation</summary>
-    - <summary>Contributing</summary>
-   </details>
+    + Installation
+    + Contributing
 </details>
 
 <details>
