@@ -1,5 +1,4 @@
 # Meet Aureus 
-#### Last Updated: 3/28/2022
 
 Aureus (pronouced Ore-riss) is Astra Laboratories' Universal Design System (or UDS for short). The design system is broken into a couple of different parts: 
 
