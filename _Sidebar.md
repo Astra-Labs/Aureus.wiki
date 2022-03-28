@@ -1,18 +1,18 @@
 <details>
 <summary>Codebase</summary>
-+ <details>
-    <summary>Installation</summary>
-    <summary>Contributing</summary>
+   <details>
+    1. <summary>Installation</summary>
+    2. <summary>Contributing</summary>
    </details>
 </details>
 
 <details>
 <summary>Tutorials</summary>
-+ <details>
-    <summary>Initializing your resource</summary>
-    <summary>Creating a new view</summary>
-    <summary>Creating a Core Tool</summary>
-    <summary>Managing Safety Plan items</summary>
+  <details>
+    1. <summary>Initializing your resource</summary>
+    2. <summary>Creating a new view</summary>
+    3. <summary>Creating a Core Tool</summary>
+    4. <summary>Managing Safety Plan items</summary>
    </details>
 </details>
 
