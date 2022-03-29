@@ -24,4 +24,4 @@ var accessibility = Accessibility();
 
 | Name | Constructor | Returns | Description | 
 |--------|-------------|----------|----------|
-| textStringSize |textStringSize({required String textInput, required TextStyle textStyle, required TextDirection textDirection, required MediaQueryData query})  | Size  | Gives properly sized bounds for text that accounts for users' text scaling factor. Must be called within Widget build() | 
+| textStringSize |`textStringSize({required String textInput, required TextStyle textStyle, required TextDirection textDirection, required MediaQueryData query})`  | Size  | Gives properly sized bounds for text that accounts for users' text scaling factor. Must be called within Widget build() | 
