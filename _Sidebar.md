@@ -1,33 +1,33 @@
 <details>
 <summary><h1>Codebase</h1></summary>
     <ul>
-    <a href = ''><li><h2>Installation</h2></li></a>
-    <a href = 'https://github.com/Astra-Labs/Aureus/wiki/Contribution#best-practices'><li><h2>Contributing</h2></li></a>
+    <a href = ''><li><h3>Installation</h3></li></a>
+    <a href = 'https://github.com/Astra-Labs/Aureus/wiki/Contribution#best-practices'><li><h3>Contributing</h3></li></a>
     </ul>
 </details>
 <details>
 <summary><h1>Tutorials</h1></summary>
     <ul>
-    <a href = ''><li><h2>Initializing your resource</h2></li></a>
-    <a href = ''><li><h2>Creating a new view</h2></li></a>
-    <a href = ''><li><h2>Creating a Core Tool</h2></li></a>
-    <a href = ''><li><h2>Managing Safety Plan items</h2></li></a>
+    <a href = ''><li><h3>Initializing your resource</h3></li></a>
+    <a href = ''><li><h3>Creating a new view</h3></li></a>
+    <a href = ''><li><h3>Creating a Core Tool</h3></li></a>
+    <a href = ''><li><h3>Managing Safety Plan items</h3></li></a>
     </ul>
 </details>
 <details>
 <summary><h1>Design</h1></summary>
     <ul>
-    <a href = ''><li><h2>Exchange of Trust</h2></li></a>
-    <a href = ''><li><h2>Sensation</h2></li></a>
+    <a href = ''><li><h3>Exchange of Trust</h3></li></a>
+    <a href = ''><li><h3>Sensation</h3></li></a>
     </ul>
 </details>
 <details>
 <summary><h1>Core</h1></summary>
    <ul>
-   <a href = ''><li><h2>Accessibility</h2></li></a>
-   <a href = ''><li><h2>Safety</h2></li></a>
+   <a href = ''><li><h3>Accessibility</h3></li></a>
+   <a href = ''><li><h3>Safety</h3></li></a>
    <details>
-   <summary><h2>Foundation</h2></summary>
+   <summary><h3>Foundation</h3></summary>
          <ul>
          <a href ''><li><h4>Decorators</h4></li></a>
          <a href = ''><li><h4>Sizing</h4></li></a>
@@ -40,16 +40,16 @@
 <summary><h1>Objects</h1></summary>
    <ul>
    <details>
-   <summary><h2>Components</h2></summary>
+   <summary><h3>Components</h3></summary>
    </details>
    <details>
-   <summary><h2>Elements</h2></summary>
+   <summary><h3>Elements</h3></summary>
    </details>
    <details>
-   <summary><h2>Functionality</h2></summary>
+   <summary><h3>Functionality</h3></summary>
    </details>
    <details>
-   <summary><h2>Views</h2></summary>
+   <summary><h3>Views</h3></summary>
    </details>
    </ul>
 </details>
@@ -57,7 +57,7 @@
 <summary><h1>Widgets</h1></summary>
     <ul>
     <details>
-    <summary><h2>Components</h2></summary>
+    <summary><h3>Components</h3></summary>
         <ul>
         <details>
         <summary><h4>Alert Controllers</h4></summary>
@@ -80,7 +80,7 @@
         </ul>
    </details>
    <details>
-   <summary><h2>Elements</h2></summary>
+   <summary><h3>Elements</h3></summary>
         <ul>
         <details>
         <summary><h4>Badges</h4></summary>
@@ -97,7 +97,7 @@
         </ul>
   </details>
   <details>
-  <summary><h2>Tools</h2></summary>
+  <summary><h3>Tools</h3></summary>
         <ul>
         <details>
         <summary><h4>Mini Tools</h4></summary>
@@ -114,7 +114,7 @@
         </ul>
   </details>
   <details>
-  <summary><h2>Views</h2></summary>
+  <summary><h3>Views</h3></summary>
         <ul>
         <details>
         <summary><h4>Onboarding</h4></summary>
