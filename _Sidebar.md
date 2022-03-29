@@ -5,7 +5,6 @@
     <li><h2>Contributing</h2></li>
     </ul>
 </details>
-<hr>
 <details>
 <summary><h1>Tutorials</h1></summary>
     <ul>
@@ -15,7 +14,6 @@
     <li><h2>Managing Safety Plan items</h2></li>
     </ul>
 </details>
-<hr>
 <details>
 <summary><h1>Design</h1></summary>
     <ul>
@@ -23,7 +21,6 @@
     <li><h2>Sensation</h2></li>
     </ul>
 </details>
-<hr>
 <details>
 <summary><h1>Core</h1></summary>
    <ul>
@@ -39,8 +36,6 @@
     </details>
    </ul>
 </details>
-
-<hr>
 <details>
 <summary><h1>Objects</h1></summary>
    <ul>
@@ -58,8 +53,6 @@
    </details>
    </ul>
 </details>
-<hr>
-
 <details>
 <summary><h1>Widgets</h1></summary>
     <ul>
