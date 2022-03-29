@@ -4,7 +4,7 @@
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Installation">Installation</a></h3></li>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Contribution">Contributing</a></h3></li>
     <details>
-    <summary><h1>Design</h1></summary>
+    <summary><h3>Design</h3></summary>
     <ul>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Exchange-of-Trust">Exchange of Trust</a></h3></li>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Sensation">Sensation</a></h3></li>
