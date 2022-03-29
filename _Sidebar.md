@@ -32,6 +32,7 @@
          <li><h4><a href="https://www.w3schools.com/">Decorators</a></h4></li>
          <li><h4><a href="https://www.w3schools.com/">Sizing</a></h4></li>
          <li><h4><a href="https://www.w3schools.com/">Coloration</a></h4></li>
+         <li><h4><a href="https://github.com/Astra-Labs/Aureus/wiki/Text">Text</a></h4></li>
          </ul>
     </details>
    </ul>
