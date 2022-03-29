@@ -3,6 +3,13 @@
     <ul>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Installation">Installation</a></h3></li>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Contribution">Contributing</a></h3></li>
+    <details>
+    <summary><h1>Design</h1></summary>
+    <ul>
+    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Exchange-of-Trust">Exchange of Trust</a></h3></li>
+    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Sensation">Sensation</a></h3></li>
+    </ul>
+    </details>
     </ul>
 </details>
 <details>
@@ -12,13 +19,6 @@
     <li><h3><a href="https://www.w3schools.com/">Creating a new view</a></h3></li>
     <li><h3><a href="https://www.w3schools.com/">Creating a Core Tool</a></h3></li>
     <li><h3><a href="https://www.w3schools.com/">Managing Safety Plan items</a></h3></li>
-    </ul>
-</details>
-<details>
-<summary><h1>Design</h1></summary>
-    <ul>
-    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Exchange-of-Trust">Exchange of Trust</a></h3></li>
-    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Sensation">Sensation</a></h3></li>
     </ul>
 </details>
 <details>
