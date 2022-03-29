@@ -32,9 +32,9 @@
    <details>
    <summary><h2>Foundation</h2></summary>
          <ul>
-         <li>Decorators</li>
-         <li>Sizing</li>
-         <li>Coloration</li>
+         <li><h4>Decorators</li>
+         <li><h4>Sizing</li>
+         <li><h4>Coloration</li>
          </ul>
     </details>
    </ul>
@@ -67,22 +67,22 @@
     <summary><h2>Components</h2></summary>
         <ul>
         <details>
-        <summary>Alert Controllers</summary>
+        <summary><h4>Alert Controllers</h4></summary>
         </details>
         <details>
-        <summary>Buttons</summary>
+        <summary><h4>Buttons</h4></summary>
         </details>
         <details>
-        <summary>Collection Views</summary>
+        <summary><h4>Collection Views</h4></summary>
         </details>
         <details>
-        <summary>Communication</summary>
+        <summary><h4>Communication</h4></summary>
         </details>
         <details>
-        <summary>Input Forms</summary>
+        <summary><h4>Input Forms</h4></summary>
         </details>
         <details>
-        <summary>Tabbing Bars</summary>
+        <summary><h4>Tabbing Bars</h4></summary>
         </details>
         </ul>
    </details>
@@ -90,16 +90,16 @@
    <summary><h2>Elements</h2></summary>
         <ul>
         <details>
-        <summary>Badges</summary>
+        <summary><h4>Badges</h4></summary>
         </details>
         <details>
-        <summary>Cards</summary>
+        <summary><h4>Cards</h4></summary>
         </details>
         <details>
-        <summary>User Input</summary>
+        <summary><h4>User Input</h4></summary>
         </details>
         <details>
-        <summary>Misc</summary>
+        <summary><h4>Misc</h4></summary>
         </details>
         </ul>
   </details>
@@ -107,16 +107,16 @@
   <summary><h2>Tools</h2></summary>
         <ul>
         <details>
-        <summary>Mini Tools</summary>
+        <summary><h4>Mini Tools</h4></summary>
         </details>
         <details>
-        <summary>Trackers</summary>
+        <summary><h4>Trackers</h4></summary>
         </details>
         <details>
-        <summary>User Input</summary>
+        <summary><h4>User Input</h4></summary>
         </details>
         <details>
-        <summary>User Selection</summary>
+        <summary><h4>User Selection</h4></summary>
         </details>
         </ul>
   </details>
@@ -124,19 +124,19 @@
   <summary><h2>Views</h2></summary>
         <ul>
         <details>
-        <summary>Onboarding</summary>
+        <summary><h4>Onboarding</h4></summary>
         </details>
         <details>
-        <summary>Safety Plan</summary>
+        <summary><h4>Safety Plan</h4></summary>
         </details>
         <details>
-        <summary>Supporting</summary>
+        <summary><h4>Supporting</h4></summary>
         </details>
         <details>
-        <summary>Tool Library</summary>
+        <summary><h4>Tool Library</h4></summary>
         </details>
         <details>
-        <summary>Misc</summary>
+        <summary><h4>Misc</h4></summary>
         </details>
         </ul>
     </ul>
