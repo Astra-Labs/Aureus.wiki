@@ -1,5 +1,5 @@
 <details>
-<summary>Codebase</summary>
+<summary><h1>Codebase</h1></summary>
     <ul>
     <li>Installation</li>
     <li>Contributing</li>
