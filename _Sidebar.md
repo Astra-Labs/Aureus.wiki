@@ -24,7 +24,7 @@
 <details>
 <summary><h1>Core</h1></summary>
    <ul>
-   <li><h3><a href="https://www.w3schools.com/">Accessibility</a></h3></li>
+   <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Accessibility">Accessibility</a></h3></li>
    <li><h3><a href="https://www.w3schools.com/">Safety</a></h3></li>
    <details>
    <summary><h3>Foundation</h3></summary>
