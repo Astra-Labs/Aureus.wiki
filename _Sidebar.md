@@ -1,37 +1,37 @@
 <details>
 <summary><h1>Codebase</h1></summary>
     <ul>
-    <a href = ''><li><h3>Installation</h3></li></a>
-    <li><h3>[Contributing](https://github.com/Astra-Labs/Aureus/wiki/Contribution#best-practices)</h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Installation</a></h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Contributing</a></h3></li>
     </ul>
 </details>
 <details>
 <summary><h1>Tutorials</h1></summary>
     <ul>
-    <a href = ''><li><h3>Initializing your resource</h3></li></a>
-    <a href = ''><li><h3>Creating a new view</h3></li></a>
-    <a href = ''><li><h3>Creating a Core Tool</h3></li></a>
-    <a href = ''><li><h3>Managing Safety Plan items</h3></li></a>
+    <li><h3><a href="https://www.w3schools.com/">Initializing your resource</a></h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Creating a new view</a></h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Creating a Core Tool</a></h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Managing Safety Plan items</a></h3></li>
     </ul>
 </details>
 <details>
 <summary><h1>Design</h1></summary>
     <ul>
-    <a href = ''><li><h3>Exchange of Trust</h3></li></a>
-    <a href = ''><li><h3>Sensation</h3></li></a>
+    <li><h3><a href="https://www.w3schools.com/">Exchange of Trust</a></h3></li>
+    <li><h3><a href="https://www.w3schools.com/">Sensation</a></h3></li>
     </ul>
 </details>
 <details>
 <summary><h1>Core</h1></summary>
    <ul>
-   <a href = ''><li><h3>Accessibility</h3></li></a>
-   <a href = ''><li><h3>Safety</h3></li></a>
+   <li><h3><a href="https://www.w3schools.com/">Accessibility</a></h3></li>
+   <li><h3><a href="https://www.w3schools.com/">Safety</a></h3></li>
    <details>
    <summary><h3>Foundation</h3></summary>
          <ul>
-         <a href ''><li><h4>Decorators</h4></li></a>
-         <a href = ''><li><h4>Sizing</h4></li></a>
-         <a href = ''><li><h4>Coloration</h4></li></a>
+         <li><h4><a href="https://www.w3schools.com/">Decorators</a></h4></li>
+         <li><h4><a href="https://www.w3schools.com/">Sizing</a></h4></li>
+         <li><h4><a href="https://www.w3schools.com/">Coloration</a></h4></li>
          </ul>
     </details>
    </ul>
