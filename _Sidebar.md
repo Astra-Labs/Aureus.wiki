@@ -2,7 +2,7 @@
 <summary><h1>Codebase</h1></summary>
     <ul>
     <a href = ''><li><h3>Installation</h3></li></a>
-    <a href = 'https://github.com/Astra-Labs/Aureus/wiki/Contribution#best-practices'><li><h3>Contributing</h3></li></a>
+    <li><h3>[Contributing](https://github.com/Astra-Labs/Aureus/wiki/Contribution#best-practices)</h3></li>
     </ul>
 </details>
 <details>
