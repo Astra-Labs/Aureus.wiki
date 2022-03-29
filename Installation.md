@@ -1,6 +1,6 @@
 ### NOTE
 
-**Please note Aureus is in active beta development, and is pushing regular API breaking changes often. It is not recommended to build production apps on this if you are NOT developing an Astra resource. **
+** Please note Aureus is in active beta development, and is pushing regular API breaking changes often. It is not recommended to build production apps on this if you are NOT developing an Astra resource. **
 
 ### Downloading
 You can find Aureus on pub.dev here. Use the command 'flutter pub add aureus' in your Flutter project to add Aureus. 
