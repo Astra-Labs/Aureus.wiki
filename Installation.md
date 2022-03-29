@@ -1,5 +1,3 @@
-# Installation 
-
 ### NOTE
 
 **Please note Aureus is in active beta development, and is pushing regular API breaking changes often. It is not recommended to build production apps on this if you are NOT developing an Astra resource. **
