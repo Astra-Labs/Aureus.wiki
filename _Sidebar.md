@@ -1,36 +1,36 @@
 <details>
 <summary><h1>Codebase</h1></summary>
     <ul>
-    <li>Installation</li>
-    <li>Contributing</li>
+    <li><h2>Installation</h2></li>
+    <li><h2>Contributing</h2></li>
     </ul>
 </details>
 <hr>
 <details>
-<summary>Tutorials</summary>
+<summary><h1>Tutorials</h1></summary>
     <ul>
-    <li>Initializing your resource</li>
-    <li>Creating a new view</li>
-    <li>Creating a Core Tool</li>
-    <li>Managing Safety Plan items</li>
+    <li><h2>Initializing your resource</h2></li>
+    <li><h2>Creating a new view</h2></li>
+    <li><h2>Creating a Core Tool</h2></li>
+    <li><h2>Managing Safety Plan items</h2></li>
     </ul>
 </details>
 <hr>
 <details>
-<summary>Design</summary>
+<summary><h1>Design</h1></summary>
     <ul>
-    <li>Exchange of Trust</li>
-    <li>Sensation</li>
+    <li><h2>Exchange of Trust</h2></li>
+    <li><h2>Sensation</h2></li>
     </ul>
 </details>
 <hr>
 <details>
-<summary>Core</summary>
+<summary><h1>Core</h1></summary>
    <ul>
-   <li>Accessibility</li>
-   <li>Safety</li>
+   <li><h2>Accessibility</h2></li>
+   <li><h2>Safety</h2></li>
    <details>
-   <summary>Foundation</summary>
+   <summary><h2>Foundation</h2></summary>
          <ul>
          <li>Decorators</li>
          <li>Sizing</li>
@@ -42,29 +42,29 @@
 
 <hr>
 <details>
-<summary>Objects</summary>
+<summary><h1>Objects</h1></summary>
    <ul>
    <details>
-   <summary>Components</summary>
+   <summary><h2>Components</h2></summary>
    </details>
    <details>
-   <summary>Elements</summary>
+   <summary><h2>Elements</h2></summary>
    </details>
    <details>
-   <summary>Functionality</summary>
+   <summary><h2>Functionality</h2></summary>
    </details>
    <details>
-   <summary>Views</summary>
+   <summary><h2>Views</h2></summary>
    </details>
    </ul>
 </details>
 <hr>
 
 <details>
-<summary>Widgets</summary>
+<summary><h1>Widgets</h1></summary>
     <ul>
     <details>
-    <summary>Components</summary>
+    <summary><h2>Components</h2></summary>
         <ul>
         <details>
         <summary>Alert Controllers</summary>
@@ -87,7 +87,7 @@
         </ul>
    </details>
    <details>
-   <summary>Elements</summary>
+   <summary><h2>Elements</h2></summary>
         <ul>
         <details>
         <summary>Badges</summary>
@@ -104,7 +104,7 @@
         </ul>
   </details>
   <details>
-  <summary>Tools</summary>
+  <summary><h2>Tools</h2></summary>
         <ul>
         <details>
         <summary>Mini Tools</summary>
@@ -121,7 +121,7 @@
         </ul>
   </details>
   <details>
-  <summary>Views</summary>
+  <summary><h2>Views</h2></summary>
         <ul>
         <details>
         <summary>Onboarding</summary>
