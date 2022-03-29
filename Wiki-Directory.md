@@ -3,8 +3,16 @@
     <ul>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Installation">Installation</a></h3></li>
     <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Contribution">Contributing</a></h3></li>
+    <details>
+    <summary><h3>Design</h3></summary>
+    <ul>
+    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Exchange-of-Trust">Exchange of Trust</a></h3></li>
+    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Sensation">Sensation</a></h3></li>
+    </ul>
+    </details>
     </ul>
 </details>
+<!-------------END OF CODEBASE SECTION------------------>
 <details>
 <summary><h1>Tutorials</h1></summary>
     <ul>
@@ -14,13 +22,7 @@
     <li><h3><a href="https://www.w3schools.com/">Managing Safety Plan items</a></h3></li>
     </ul>
 </details>
-<details>
-<summary><h1>Design</h1></summary>
-    <ul>
-    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Exchange-of-Trust">Exchange of Trust</a></h3></li>
-    <li><h3><a href="https://github.com/Astra-Labs/Aureus/wiki/Sensation">Sensation</a></h3></li>
-    </ul>
-</details>
+<!-------------END OF TUTORIALS SECTION------------------>
 <details>
 <summary><h1>Core</h1></summary>
    <ul>
@@ -37,6 +39,7 @@
     </details>
    </ul>
 </details>
+<!-------------END OF CORE SECTION------------------>
 <details>
 <summary><h1>Objects</h1></summary>
    <ul>
@@ -54,6 +57,7 @@
    </details>
    </ul>
 </details>
+<!-------------END OF OBJECTS SECTION------------------>
 <details>
 <summary><h1>Widgets</h1></summary>
     <ul>
@@ -80,6 +84,7 @@
         </details>
         </ul>
    </details>
+   <!-------------END OF COMPONENTS SECTION------------------>
    <details>
    <summary><h3>Elements</h3></summary>
         <ul>
@@ -97,6 +102,7 @@
         </details>
         </ul>
   </details>
+  <!-------------END OF ELEMENTS SECTION------------------>
   <details>
   <summary><h3>Tools</h3></summary>
         <ul>
@@ -114,6 +120,7 @@
         </details>
         </ul>
   </details>
+  <!-------------END OF TOOLS SECTION------------------>
   <details>
   <summary><h3>Views</h3></summary>
         <ul>
@@ -134,5 +141,7 @@
         </details>
         </ul>
     </ul>
-   </details>
+    <!-------------END OF TOOLS SECTION------------------>
+   </details> 
 </details>
+<!-------------END OF WIDGETS SECTION------------------>
