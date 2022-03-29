@@ -155,6 +155,7 @@
         </details>
         <details>
         <summary><h4>Cards</h4></summary>
+           <ul>
            <details>
            <summary><h4>Complex</h4></summary>
                 <ul>
@@ -187,7 +188,8 @@
                 <li><a href ="">StandardSelectionCardElement</a></li>
                 <li><a href ="">StandardSwitchCardElement</a></li>
                 </ul>
-           </details>
+             </details> 
+             </ul>
         </details>
         <details>
         <summary><h4>User Input</h4></summary>
@@ -198,6 +200,7 @@
             <li><a href ="">SliderElement</a></li>
             </ul>
         </details>
+        <details>
         <summary><h4>Information Hierarchy</h4></summary>
             <ul>
             <li><a href ="">ArticleViewElement</a></li>
@@ -222,7 +225,6 @@
             </ul>
         </details>
         </ul>
-      </details>
   </details>
   <!-------------END OF ELEMENTS SECTION------------------>
   <details>
@@ -273,8 +275,8 @@
             <li><a href ="">MultiCategoryCardSelectInputToolTemplate</a></li>
             <li><a href ="">YesNoButtonSelectToolTemplate</a></li>
             </ul>
-        </ul>
       </details>
+      </ul>
   </details>
   <!-------------END OF TOOLS SECTION------------------>
   <details>
