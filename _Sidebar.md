@@ -1,3 +1,4 @@
+<ul>
 <details>
 <summary><h1>Codebase</h1></summary>
     <ul>
@@ -330,3 +331,4 @@
   </details>
 </details>
 <!-------------END OF WIDGETS SECTION------------------>
+</ul>
