@@ -222,14 +222,13 @@
             </ul>
         </details>
         </ul>
+      </details>
   </details>
   <!-------------END OF ELEMENTS SECTION------------------>
   <details>
   <summary><h3>Tools</h3></summary>
         <ul>
         <details>
-        <li><a href ="">BaseCardToolTemplate</a></li>
-        <li><a href ="">BasePageToolTemplate</a></li>
         <summary><h4>Mini Tools</h4></summary>
             <ul>
             <li><a href ="">CameraInputToolTemplate</a></li>
@@ -274,8 +273,8 @@
             <li><a href ="">MultiCategoryCardSelectInputToolTemplate</a></li>
             <li><a href ="">YesNoButtonSelectToolTemplate</a></li>
             </ul>
-        </details>
         </ul>
+      </details>
   </details>
   <!-------------END OF TOOLS SECTION------------------>
   <details>
@@ -327,9 +326,8 @@
             <li><a href ="">SplashScreenView</a></li>
             </ul>
         </details>
-        </ul>
     </ul>
-    <!-------------END OF TOOLS SECTION------------------>
-   </details> 
+    <!-------------END OF VIEWS SECTION------------------>
+  </details>
 </details>
 <!-------------END OF WIDGETS SECTION------------------>
