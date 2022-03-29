@@ -12,6 +12,7 @@
     </details>
     </ul>
 </details>
+<hr>
 <!-------------END OF CODEBASE SECTION------------------>
 <details>
 <summary><h1>Tutorials</h1></summary>
@@ -22,6 +23,7 @@
     <li><h3><a href="https://www.w3schools.com/">Managing Safety Plan items</a></h3></li>
     </ul>
 </details>
+<hr>
 <!-------------END OF TUTORIALS SECTION------------------>
 <details>
 <summary><h1>Core</h1></summary>
@@ -39,6 +41,7 @@
     </details>
    </ul>
 </details>
+<hr>
 <!-------------END OF CORE SECTION------------------>
 <details>
 <summary><h1>Objects</h1></summary>
@@ -78,6 +81,7 @@
    </details>
    </ul>
 </details>
+<hr>
 <!-------------END OF OBJECTS SECTION------------------>
 <details>
 <summary><h1>Widgets</h1></summary>
